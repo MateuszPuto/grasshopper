@@ -1,7 +1,6 @@
 # Grasshopper architecture
 
-```"The grasshopper shall be a burden."
-— Ecclesiastes 12:5```
+``` The grasshopper shall be a burden. — Ecclesiastes 12:5 ```
 
 ## Deprecated: this implementation fails to apply triangular masking
 
