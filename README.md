@@ -2,7 +2,7 @@
 
 ``` The grasshopper shall be a burden. — Ecclesiastes 12:5 ```
 
-## Deprecated: this implementation fails to apply triangular masking
+## Deprecated: this implementation fails to apply triangular masking; for a correct implementation check Locust repository
 
 This is a twist on classic Trainsformer architecture. The attention is used to reorder the value query and later compute the convolution over it.
 
